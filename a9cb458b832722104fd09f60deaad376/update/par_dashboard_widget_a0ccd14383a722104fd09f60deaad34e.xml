@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">e4ccd14383a722104fd09f60deaad316</canvas>
+        <component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component>
+        <component_props>{"table":"x_832846_to_do_to_do","columnPreferenceKey":"","fixedQuery":"","followFilters":true,"listTitle":"My Things To Do This Quarter","columns":"to_do_item,importance,due_date,progress,project","query":"assigned_toDYNAMIC90d1921e5f510100a9ad2572f2b477fe^due_dateONThis quarter@javascript:gs.beginningOfThisQuarter()@javascript:gs.endOfThisQuarter()","groupByField":"","hideViewAll":false,"hideHighlightedValues":false,"showBorder":true,"bare":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"nrlLandmark":true,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":true,"hideDotwalk":true,"hideColumnReorder":true,"hideRowSelector":false,"hideColumnGrouping":true,"hideColumnResizing":true,"hideColumnFiltering":true,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":false,"isDashboard":true,"id":"columns","value":"to_do_item,importance,due_date,progress,project","propLabel":"Columns","noDebounce":true}</component_props>
+        <h>18</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-28 10:56:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a0ccd14383a722104fd09f60deaad34e</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="To Do" source="x_832846_to_do">a9cb458b832722104fd09f60deaad376</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="To Do">a9cb458b832722104fd09f60deaad376</sys_scope>
+        <sys_update_name>par_dashboard_widget_a0ccd14383a722104fd09f60deaad34e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-28 11:30:23</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>25</y>
+    </par_dashboard_widget>
+</record_update>
